@@ -80,4 +80,4 @@ Routine work defaults to available **Google/Gemini** models; head agents and orc
 
 ---
 
-_Synced from [`wiki/AGENT_CATALOG.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/AGENT_CATALOG.md) at `2b393b9abfd5` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/AGENT_CATALOG.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/AGENT_CATALOG.md) at `482bbe2e1527` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

@@ -56,4 +56,4 @@ python tools/rehab/anti_slop_lint.py --repo . --baseline .rehab-baseline.json
 
 ---
 
-_Synced from [`wiki/README.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/README.md) at `2b393b9abfd5` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/README.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/README.md) at `482bbe2e1527` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

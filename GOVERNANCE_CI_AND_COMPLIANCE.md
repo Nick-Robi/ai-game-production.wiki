@@ -156,4 +156,4 @@ Enforced on code files (TypeScript, JavaScript, Python, C/C++, C#, Rust, GLSL, C
 
 ---
 
-_Synced from [`wiki/GOVERNANCE_CI_AND_COMPLIANCE.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/GOVERNANCE_CI_AND_COMPLIANCE.md) at `2b393b9abfd5` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/GOVERNANCE_CI_AND_COMPLIANCE.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/GOVERNANCE_CI_AND_COMPLIANCE.md) at `482bbe2e1527` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

@@ -108,4 +108,4 @@ Based on 2025–2026 multi-agent token-efficiency research (progressive disclosu
 
 ---
 
-_Synced from [`wiki/MODEL_EFFICIENCY.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/MODEL_EFFICIENCY.md) at `2b393b9abfd5` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/MODEL_EFFICIENCY.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/MODEL_EFFICIENCY.md) at `482bbe2e1527` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

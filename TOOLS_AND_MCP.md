@@ -182,4 +182,4 @@ Tracked in [`tools/gamedev-ecosystem/manifest.json`](https://github.com/Nick-Rob
 
 ---
 
-_Synced from [`wiki/TOOLS_AND_MCP.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/TOOLS_AND_MCP.md) at `2b393b9abfd5` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/TOOLS_AND_MCP.md`](https://github.com/Nick-Robi/ai-game-production/blob/main/wiki/TOOLS_AND_MCP.md) at `482bbe2e1527` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
